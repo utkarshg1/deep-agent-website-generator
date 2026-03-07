@@ -245,7 +245,7 @@ Prioritize:
 """
 
 agent = create_deep_agent(
-    model="openai:gpt-5.4-2026-03-05",
+    model="openai:gpt-5-mini-2025-08-07",
     tools=[generate_website_image],
     system_prompt=prompt,
     backend=FilesystemBackend(root_dir="./workspace", virtual_mode=True),
